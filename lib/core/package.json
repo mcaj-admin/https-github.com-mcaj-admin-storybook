@@ -91,7 +91,7 @@
     "find-up": "^4.1.0",
     "fork-ts-checker-webpack-plugin": "^4.1.4",
     "fs-extra": "^9.0.0",
-    "glob": "^7.1.6",
+    "glob": "^15.0.0",
     "glob-base": "^0.3.0",
     "glob-promise": "^3.4.0",
     "global": "^4.3.2",
